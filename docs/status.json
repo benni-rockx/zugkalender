@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T11:55:01.584176+01:00",
-  "valid_from": "2026-12-17",
-  "valid_until": "2027-01-21",
-  "events": 56,
-  "outbound_events": 34,
-  "return_events": 22,
+  "generated_at": "2026-12-18T11:29:06.894372+01:00",
+  "valid_from": "2026-12-18",
+  "valid_until": "2027-01-22",
+  "events": 52,
+  "outbound_events": 32,
+  "return_events": 20,
   "source": "https://download.gtfs.de/germany/rv_free/latest.zip",
   "source_license": "Creative Commons 4.0",
   "stations": {
