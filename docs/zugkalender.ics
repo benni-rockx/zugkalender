@@ -6,30 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Zugverbindungen Niederweimar ↔ Frankfurt
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:20270104-outbound-9dzf-11-22@zugkalender
-DTSTAMP:20270101T134224
-DTSTART;TZID=Europe/Berlin:20270104T065400
-DTEND;TZID=Europe/Berlin:20270104T080900
-SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
-DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
-LOCATION:Niederweimar
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104-outbound-9tet-10-21@zugkalender
-DTSTAMP:20270101T134224
-DTSTART;TZID=Europe/Berlin:20270104T055400
-DTEND;TZID=Europe/Berlin:20270104T070900
-SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
-DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
-LOCATION:Niederweimar
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104-outbound-5yat-2-18@zugkalender
-DTSTAMP:20270101T134224
+UID:20270104-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122243
 DTSTART;TZID=Europe/Berlin:20270104T062400
 DTEND;TZID=Europe/Berlin:20270104T075900
 SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
@@ -39,10 +17,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270105-outbound-9dzf-11-22@zugkalender
-DTSTAMP:20270101T134224
-DTSTART;TZID=Europe/Berlin:20270105T065400
-DTEND;TZID=Europe/Berlin:20270105T080900
+UID:20270104-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122243
+DTSTART;TZID=Europe/Berlin:20270104T065400
+DTEND;TZID=Europe/Berlin:20270104T080900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -50,10 +28,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270105-outbound-9tet-10-21@zugkalender
-DTSTAMP:20270101T134224
-DTSTART;TZID=Europe/Berlin:20270105T055400
-DTEND;TZID=Europe/Berlin:20270105T070900
+UID:20270104-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122243
+DTSTART;TZID=Europe/Berlin:20270104T055400
+DTEND;TZID=Europe/Berlin:20270104T070900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -61,8 +39,8 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270105-outbound-5yat-2-18@zugkalender
-DTSTAMP:20270101T134224
+UID:20270105-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122243
 DTSTART;TZID=Europe/Berlin:20270105T062400
 DTEND;TZID=Europe/Berlin:20270105T075900
 SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
@@ -72,10 +50,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270106-outbound-9dzf-11-22@zugkalender
-DTSTAMP:20270101T134225
-DTSTART;TZID=Europe/Berlin:20270106T065400
-DTEND;TZID=Europe/Berlin:20270106T080900
+UID:20270105-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122244
+DTSTART;TZID=Europe/Berlin:20270105T065400
+DTEND;TZID=Europe/Berlin:20270105T080900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -83,10 +61,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270106-outbound-9tet-10-21@zugkalender
-DTSTAMP:20270101T134225
-DTSTART;TZID=Europe/Berlin:20270106T055400
-DTEND;TZID=Europe/Berlin:20270106T070900
+UID:20270105-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122244
+DTSTART;TZID=Europe/Berlin:20270105T055400
+DTEND;TZID=Europe/Berlin:20270105T070900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -94,8 +72,8 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270106-outbound-5yat-2-18@zugkalender
-DTSTAMP:20270101T134225
+UID:20270106-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122244
 DTSTART;TZID=Europe/Berlin:20270106T062400
 DTEND;TZID=Europe/Berlin:20270106T075900
 SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
@@ -105,10 +83,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270107-outbound-9dzf-11-22@zugkalender
-DTSTAMP:20270101T134225
-DTSTART;TZID=Europe/Berlin:20270107T065400
-DTEND;TZID=Europe/Berlin:20270107T080900
+UID:20270106-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122244
+DTSTART;TZID=Europe/Berlin:20270106T065400
+DTEND;TZID=Europe/Berlin:20270106T080900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -116,10 +94,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270107-outbound-9tet-10-21@zugkalender
-DTSTAMP:20270101T134225
-DTSTART;TZID=Europe/Berlin:20270107T055400
-DTEND;TZID=Europe/Berlin:20270107T070900
+UID:20270106-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122244
+DTSTART;TZID=Europe/Berlin:20270106T055400
+DTEND;TZID=Europe/Berlin:20270106T070900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -127,8 +105,8 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270107-outbound-5yat-2-18@zugkalender
-DTSTAMP:20270101T134225
+UID:20270107-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122244
 DTSTART;TZID=Europe/Berlin:20270107T062400
 DTEND;TZID=Europe/Berlin:20270107T075900
 SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
@@ -138,10 +116,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270108-outbound-9dzf-11-22@zugkalender
-DTSTAMP:20270101T134225
-DTSTART;TZID=Europe/Berlin:20270108T065400
-DTEND;TZID=Europe/Berlin:20270108T080900
+UID:20270107-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122244
+DTSTART;TZID=Europe/Berlin:20270107T065400
+DTEND;TZID=Europe/Berlin:20270107T080900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -149,10 +127,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270108-outbound-9tet-10-21@zugkalender
-DTSTAMP:20270101T134225
-DTSTART;TZID=Europe/Berlin:20270108T055400
-DTEND;TZID=Europe/Berlin:20270108T070900
+UID:20270107-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122244
+DTSTART;TZID=Europe/Berlin:20270107T055400
+DTEND;TZID=Europe/Berlin:20270107T070900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -160,8 +138,8 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270108-outbound-5yat-2-18@zugkalender
-DTSTAMP:20270101T134225
+UID:20270108-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122245
 DTSTART;TZID=Europe/Berlin:20270108T062400
 DTEND;TZID=Europe/Berlin:20270108T075900
 SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
@@ -171,10 +149,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270111-outbound-9dzf-11-22@zugkalender
-DTSTAMP:20270101T134226
-DTSTART;TZID=Europe/Berlin:20270111T065400
-DTEND;TZID=Europe/Berlin:20270111T080900
+UID:20270108-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122245
+DTSTART;TZID=Europe/Berlin:20270108T065400
+DTEND;TZID=Europe/Berlin:20270108T080900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -182,10 +160,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270111-outbound-9tet-10-21@zugkalender
-DTSTAMP:20270101T134226
-DTSTART;TZID=Europe/Berlin:20270111T055400
-DTEND;TZID=Europe/Berlin:20270111T070900
+UID:20270108-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122245
+DTSTART;TZID=Europe/Berlin:20270108T055400
+DTEND;TZID=Europe/Berlin:20270108T070900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -193,8 +171,8 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270111-outbound-5yat-2-18@zugkalender
-DTSTAMP:20270101T134226
+UID:20270111-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122245
 DTSTART;TZID=Europe/Berlin:20270111T062400
 DTEND;TZID=Europe/Berlin:20270111T075900
 SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
@@ -204,10 +182,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270112-outbound-9dzf-11-22@zugkalender
-DTSTAMP:20270101T134226
-DTSTART;TZID=Europe/Berlin:20270112T065400
-DTEND;TZID=Europe/Berlin:20270112T080900
+UID:20270111-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122245
+DTSTART;TZID=Europe/Berlin:20270111T065400
+DTEND;TZID=Europe/Berlin:20270111T080900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -215,10 +193,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270112-outbound-9tet-10-21@zugkalender
-DTSTAMP:20270101T134226
-DTSTART;TZID=Europe/Berlin:20270112T055400
-DTEND;TZID=Europe/Berlin:20270112T070900
+UID:20270111-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122245
+DTSTART;TZID=Europe/Berlin:20270111T055400
+DTEND;TZID=Europe/Berlin:20270111T070900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -226,8 +204,8 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270112-outbound-5yat-2-18@zugkalender
-DTSTAMP:20270101T134226
+UID:20270112-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122246
 DTSTART;TZID=Europe/Berlin:20270112T062400
 DTEND;TZID=Europe/Berlin:20270112T075900
 SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
@@ -237,10 +215,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270113-outbound-9dzf-11-22@zugkalender
-DTSTAMP:20270101T134226
-DTSTART;TZID=Europe/Berlin:20270113T065400
-DTEND;TZID=Europe/Berlin:20270113T080900
+UID:20270112-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122246
+DTSTART;TZID=Europe/Berlin:20270112T065400
+DTEND;TZID=Europe/Berlin:20270112T080900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -248,10 +226,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270113-outbound-9tet-10-21@zugkalender
-DTSTAMP:20270101T134226
-DTSTART;TZID=Europe/Berlin:20270113T055400
-DTEND;TZID=Europe/Berlin:20270113T070900
+UID:20270112-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122246
+DTSTART;TZID=Europe/Berlin:20270112T055400
+DTEND;TZID=Europe/Berlin:20270112T070900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -259,8 +237,8 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270113-outbound-5yat-2-18@zugkalender
-DTSTAMP:20270101T134226
+UID:20270113-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122246
 DTSTART;TZID=Europe/Berlin:20270113T062400
 DTEND;TZID=Europe/Berlin:20270113T075900
 SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
@@ -270,10 +248,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270114-outbound-9dzf-11-22@zugkalender
-DTSTAMP:20270101T134226
-DTSTART;TZID=Europe/Berlin:20270114T065400
-DTEND;TZID=Europe/Berlin:20270114T080900
+UID:20270113-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122246
+DTSTART;TZID=Europe/Berlin:20270113T065400
+DTEND;TZID=Europe/Berlin:20270113T080900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -281,10 +259,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270114-outbound-9tet-10-21@zugkalender
-DTSTAMP:20270101T134226
-DTSTART;TZID=Europe/Berlin:20270114T055400
-DTEND;TZID=Europe/Berlin:20270114T070900
+UID:20270113-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122246
+DTSTART;TZID=Europe/Berlin:20270113T055400
+DTEND;TZID=Europe/Berlin:20270113T070900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -292,8 +270,8 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270114-outbound-5yat-2-18@zugkalender
-DTSTAMP:20270101T134226
+UID:20270114-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122247
 DTSTART;TZID=Europe/Berlin:20270114T062400
 DTEND;TZID=Europe/Berlin:20270114T075900
 SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
@@ -303,10 +281,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270115-outbound-9dzf-11-22@zugkalender
-DTSTAMP:20270101T134227
-DTSTART;TZID=Europe/Berlin:20270115T065400
-DTEND;TZID=Europe/Berlin:20270115T080900
+UID:20270114-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122247
+DTSTART;TZID=Europe/Berlin:20270114T065400
+DTEND;TZID=Europe/Berlin:20270114T080900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -314,10 +292,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270115-outbound-9tet-10-21@zugkalender
-DTSTAMP:20270101T134227
-DTSTART;TZID=Europe/Berlin:20270115T055400
-DTEND;TZID=Europe/Berlin:20270115T070900
+UID:20270114-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122247
+DTSTART;TZID=Europe/Berlin:20270114T055400
+DTEND;TZID=Europe/Berlin:20270114T070900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -325,8 +303,8 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270115-outbound-5yat-2-18@zugkalender
-DTSTAMP:20270101T134227
+UID:20270115-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122247
 DTSTART;TZID=Europe/Berlin:20270115T062400
 DTEND;TZID=Europe/Berlin:20270115T075900
 SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
@@ -336,10 +314,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270118-outbound-9dzf-11-22@zugkalender
-DTSTAMP:20270101T134227
-DTSTART;TZID=Europe/Berlin:20270118T065400
-DTEND;TZID=Europe/Berlin:20270118T080900
+UID:20270115-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122247
+DTSTART;TZID=Europe/Berlin:20270115T065400
+DTEND;TZID=Europe/Berlin:20270115T080900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -347,10 +325,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270118-outbound-9tet-10-21@zugkalender
-DTSTAMP:20270101T134227
-DTSTART;TZID=Europe/Berlin:20270118T055400
-DTEND;TZID=Europe/Berlin:20270118T070900
+UID:20270115-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122247
+DTSTART;TZID=Europe/Berlin:20270115T055400
+DTEND;TZID=Europe/Berlin:20270115T070900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -358,8 +336,8 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270118-outbound-5yat-2-18@zugkalender
-DTSTAMP:20270101T134227
+UID:20270118-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122247
 DTSTART;TZID=Europe/Berlin:20270118T062400
 DTEND;TZID=Europe/Berlin:20270118T075900
 SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
@@ -369,10 +347,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270119-outbound-9dzf-11-22@zugkalender
-DTSTAMP:20270101T134227
-DTSTART;TZID=Europe/Berlin:20270119T065400
-DTEND;TZID=Europe/Berlin:20270119T080900
+UID:20270118-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122248
+DTSTART;TZID=Europe/Berlin:20270118T065400
+DTEND;TZID=Europe/Berlin:20270118T080900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -380,10 +358,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270119-outbound-9tet-10-21@zugkalender
-DTSTAMP:20270101T134227
-DTSTART;TZID=Europe/Berlin:20270119T055400
-DTEND;TZID=Europe/Berlin:20270119T070900
+UID:20270118-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122248
+DTSTART;TZID=Europe/Berlin:20270118T055400
+DTEND;TZID=Europe/Berlin:20270118T070900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -391,8 +369,8 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270119-outbound-5yat-2-18@zugkalender
-DTSTAMP:20270101T134227
+UID:20270119-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122248
 DTSTART;TZID=Europe/Berlin:20270119T062400
 DTEND;TZID=Europe/Berlin:20270119T075900
 SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
@@ -402,10 +380,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270120-outbound-9dzf-11-22@zugkalender
-DTSTAMP:20270101T134228
-DTSTART;TZID=Europe/Berlin:20270120T065400
-DTEND;TZID=Europe/Berlin:20270120T080900
+UID:20270119-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122248
+DTSTART;TZID=Europe/Berlin:20270119T065400
+DTEND;TZID=Europe/Berlin:20270119T080900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -413,10 +391,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270120-outbound-9tet-10-21@zugkalender
-DTSTAMP:20270101T134228
-DTSTART;TZID=Europe/Berlin:20270120T055400
-DTEND;TZID=Europe/Berlin:20270120T070900
+UID:20270119-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122248
+DTSTART;TZID=Europe/Berlin:20270119T055400
+DTEND;TZID=Europe/Berlin:20270119T070900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -424,8 +402,8 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270120-outbound-5yat-2-18@zugkalender
-DTSTAMP:20270101T134228
+UID:20270120-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122248
 DTSTART;TZID=Europe/Berlin:20270120T062400
 DTEND;TZID=Europe/Berlin:20270120T075900
 SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
@@ -435,10 +413,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270121-outbound-9dzf-11-22@zugkalender
-DTSTAMP:20270101T134228
-DTSTART;TZID=Europe/Berlin:20270121T065400
-DTEND;TZID=Europe/Berlin:20270121T080900
+UID:20270120-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122249
+DTSTART;TZID=Europe/Berlin:20270120T065400
+DTEND;TZID=Europe/Berlin:20270120T080900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -446,10 +424,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270121-outbound-9tet-10-21@zugkalender
-DTSTAMP:20270101T134228
-DTSTART;TZID=Europe/Berlin:20270121T055400
-DTEND;TZID=Europe/Berlin:20270121T070900
+UID:20270120-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122249
+DTSTART;TZID=Europe/Berlin:20270120T055400
+DTEND;TZID=Europe/Berlin:20270120T070900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -457,8 +435,8 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270121-outbound-5yat-2-18@zugkalender
-DTSTAMP:20270101T134228
+UID:20270121-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122249
 DTSTART;TZID=Europe/Berlin:20270121T062400
 DTEND;TZID=Europe/Berlin:20270121T075900
 SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
@@ -468,10 +446,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270122-outbound-9dzf-11-22@zugkalender
-DTSTAMP:20270101T134228
-DTSTART;TZID=Europe/Berlin:20270122T065400
-DTEND;TZID=Europe/Berlin:20270122T080900
+UID:20270121-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122249
+DTSTART;TZID=Europe/Berlin:20270121T065400
+DTEND;TZID=Europe/Berlin:20270121T080900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -479,10 +457,10 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270122-outbound-9tet-10-21@zugkalender
-DTSTAMP:20270101T134228
-DTSTART;TZID=Europe/Berlin:20270122T055400
-DTEND;TZID=Europe/Berlin:20270122T070900
+UID:20270121-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122249
+DTSTART;TZID=Europe/Berlin:20270121T055400
+DTEND;TZID=Europe/Berlin:20270121T070900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
@@ -490,8 +468,8 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270122-outbound-5yat-2-18@zugkalender
-DTSTAMP:20270101T134228
+UID:20270122-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122249
 DTSTART;TZID=Europe/Berlin:20270122T062400
 DTEND;TZID=Europe/Berlin:20270122T075900
 SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
@@ -501,8 +479,41 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270125-outbound-9dzf-11-22@zugkalender
-DTSTAMP:20270101T134228
+UID:20270122-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122249
+DTSTART;TZID=Europe/Berlin:20270122T065400
+DTEND;TZID=Europe/Berlin:20270122T080900
+SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
+DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
+LOCATION:Niederweimar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122249
+DTSTART;TZID=Europe/Berlin:20270122T055400
+DTEND;TZID=Europe/Berlin:20270122T070900
+SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
+DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
+LOCATION:Niederweimar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270125-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122250
+DTSTART;TZID=Europe/Berlin:20270125T062400
+DTEND;TZID=Europe/Berlin:20270125T075900
+SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
+DESCRIPTION:Abfahrt: 06:24\\nAnkunft: 07:59\\nLinie: RE30\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
+LOCATION:Niederweimar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270125-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122250
 DTSTART;TZID=Europe/Berlin:20270125T065400
 DTEND;TZID=Europe/Berlin:20270125T080900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
@@ -512,8 +523,8 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270125-outbound-9tet-10-21@zugkalender
-DTSTAMP:20270101T134228
+UID:20270125-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122250
 DTSTART;TZID=Europe/Berlin:20270125T055400
 DTEND;TZID=Europe/Berlin:20270125T070900
 SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
@@ -523,12 +534,166 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20270125-outbound-5yat-2-18@zugkalender
-DTSTAMP:20270101T134228
-DTSTART;TZID=Europe/Berlin:20270125T062400
-DTEND;TZID=Europe/Berlin:20270125T075900
+UID:20270126-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122250
+DTSTART;TZID=Europe/Berlin:20270126T062400
+DTEND;TZID=Europe/Berlin:20270126T075900
 SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
 DESCRIPTION:Abfahrt: 06:24\\nAnkunft: 07:59\\nLinie: RE30\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
+LOCATION:Niederweimar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270126-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122250
+DTSTART;TZID=Europe/Berlin:20270126T065400
+DTEND;TZID=Europe/Berlin:20270126T080900
+SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
+DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
+LOCATION:Niederweimar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270126-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122250
+DTSTART;TZID=Europe/Berlin:20270126T055400
+DTEND;TZID=Europe/Berlin:20270126T070900
+SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
+DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
+LOCATION:Niederweimar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270127-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122251
+DTSTART;TZID=Europe/Berlin:20270127T062400
+DTEND;TZID=Europe/Berlin:20270127T075900
+SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
+DESCRIPTION:Abfahrt: 06:24\\nAnkunft: 07:59\\nLinie: RE30\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
+LOCATION:Niederweimar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270127-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122251
+DTSTART;TZID=Europe/Berlin:20270127T065400
+DTEND;TZID=Europe/Berlin:20270127T080900
+SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
+DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
+LOCATION:Niederweimar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270127-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122251
+DTSTART;TZID=Europe/Berlin:20270127T055400
+DTEND;TZID=Europe/Berlin:20270127T070900
+SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
+DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
+LOCATION:Niederweimar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270128-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122251
+DTSTART;TZID=Europe/Berlin:20270128T062400
+DTEND;TZID=Europe/Berlin:20270128T075900
+SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
+DESCRIPTION:Abfahrt: 06:24\\nAnkunft: 07:59\\nLinie: RE30\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
+LOCATION:Niederweimar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270128-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122251
+DTSTART;TZID=Europe/Berlin:20270128T065400
+DTEND;TZID=Europe/Berlin:20270128T080900
+SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
+DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
+LOCATION:Niederweimar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270128-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122251
+DTSTART;TZID=Europe/Berlin:20270128T055400
+DTEND;TZID=Europe/Berlin:20270128T070900
+SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
+DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
+LOCATION:Niederweimar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270129-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122252
+DTSTART;TZID=Europe/Berlin:20270129T062400
+DTEND;TZID=Europe/Berlin:20270129T075900
+SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
+DESCRIPTION:Abfahrt: 06:24\\nAnkunft: 07:59\\nLinie: RE30\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
+LOCATION:Niederweimar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270129-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122252
+DTSTART;TZID=Europe/Berlin:20270129T065400
+DTEND;TZID=Europe/Berlin:20270129T080900
+SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
+DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
+LOCATION:Niederweimar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270129-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122252
+DTSTART;TZID=Europe/Berlin:20270129T055400
+DTEND;TZID=Europe/Berlin:20270129T070900
+SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
+DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
+LOCATION:Niederweimar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-outbound-scu3-2-18@zugkalender
+DTSTAMP:20270102T122252
+DTSTART;TZID=Europe/Berlin:20270201T062400
+DTEND;TZID=Europe/Berlin:20270201T075900
+SUMMARY:RE30: Niederweimar → Frankfurt (Main) Hbf
+DESCRIPTION:Abfahrt: 06:24\\nAnkunft: 07:59\\nLinie: RE30\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
+LOCATION:Niederweimar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-outbound-9cen-11-22@zugkalender
+DTSTAMP:20270102T122252
+DTSTART;TZID=Europe/Berlin:20270201T065400
+DTEND;TZID=Europe/Berlin:20270201T080900
+SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
+DESCRIPTION:Abfahrt: 06:54\\nAnkunft: 08:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
+LOCATION:Niederweimar
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-outbound-zv8j-10-21@zugkalender
+DTSTAMP:20270102T122252
+DTSTART;TZID=Europe/Berlin:20270201T055400
+DTEND;TZID=Europe/Berlin:20270201T070900
+SUMMARY:RB41: Niederweimar → Frankfurt (Main) Hbf
+DESCRIPTION:Abfahrt: 05:54\\nAnkunft: 07:09\\nLinie: RB41\\n\\nQuelle: GTFS.DE\\nSchienenregionalverkehr\\n\\nDieser Kalender enthält Fahrplandaten.\\nVerspätungen oder kurzfristige Zugausfälle werden nicht berücksichtigt.
 LOCATION:Niederweimar
 STATUS:CONFIRMED
 TRANSP:OPAQUE
